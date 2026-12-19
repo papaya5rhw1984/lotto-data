@@ -1,41 +1,40 @@
 {
-  "draw_no": 1254,
+  "draw_no": 1255,
   "numbers": [
-    24,
-    33,
-    36,
-    39,
-    41,
-    43
+    4,
+    14,
+    16,
+    23,
+    31,
+    45
   ],
-  "bonus_no": 23,
-  "date": "2026-12-12T00:00:00Z",
+  "bonus_no": 27,
+  "date": "2026-12-19T00:00:00Z",
   "divisions": [
     {
-      "prize": 1465062394,
-      "winners": 20
+      "prize": 2038660849,
+      "winners": 14
     },
     {
-      "prize": 65993802,
-      "winners": 74
+      "prize": 65162676,
+      "winners": 73
     },
     {
-      "prize": 1596973,
-      "winners": 3058
+      "prize": 1456484,
+      "winners": 3266
     },
     {
       "prize": 50000,
-      "winners": 148633
+      "winners": 165982
     },
     {
       "prize": 5000,
-      "winners": 2515062
+      "winners": 2604574
     }
   ],
-  "total_sales_amount": 118150581000,
+  "total_sales_amount": 118753945000,
   "winners_combination": {
-    "auto": 13,
-    "semi_auto": 1,
-    "manual": 6
+    "auto": 10,
+    "manual": 4
   }
 }
